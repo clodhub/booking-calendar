@@ -1,0 +1,19 @@
+{
+  "id": "com.clodhub.booking-calendar",
+  "name": "Booking calendar",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/booking-calendar",
+  "version": "0.1.0",
+  "ports": [
+    {
+      "id": "booking-calendar",
+      "name": "Booking calendar",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/booking-calendar",
+      "version": "1.0.0"
+    }
+  ],
+  "settings": []
+}

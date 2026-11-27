@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "booking-calendar-connected",
+  "title": "Booking calendar: connected consumer",
+  "status": "example",
+  "view": "component",
+  "focus": "component",
+  "definitions": [
+    {
+      "id": "com.clodhub.booking-calendar",
+      "name": "Booking calendar",
+      "kind": "component",
+      "status": "example",
+      "package": "pkg:clod/com.clodhub/booking-calendar",
+      "version": "0.1.0",
+      "ports": [
+        {
+          "id": "booking-calendar",
+          "name": "Booking calendar",
+          "direction": "output",
+          "kind": "interface",
+          "type": "com.clodhub/booking-calendar",
+          "version": "1.0.0"
+        }
+      ],
+      "settings": []
+    },
+    {
+      "id": "consumer",
+      "name": "Example application consumer",
+      "kind": "application",
+      "status": "example",
+      "revision": "0.1.0",
+      "ports": [
+        {
+          "id": "booking-calendar",
+          "name": "Booking calendar",
+          "direction": "input",
+          "kind": "interface",
+          "type": "com.clodhub/booking-calendar",
+          "version": "1.0.0",
+          "required": true,
+          "cardinality": "one"
+        }
+      ],
+      "settings": []
+    }
+  ],
+  "instances": [
+    {
+      "id": "component",
+      "name": "Booking calendar",
+      "definition": "com.clodhub.booking-calendar",
+      "configuration": {}
+    },
+    {
+      "id": "consumer",
+      "name": "Example consumer",
+      "definition": "consumer",
+      "configuration": {}
+    }
+  ],
+  "connections": [
+    {
+      "source": {
+        "instance": "component",
+        "port": "booking-calendar"
+      },
+      "target": {
+        "instance": "consumer",
+        "port": "booking-calendar"
+      }
+    }
+  ]
+}
