@@ -49,7 +49,7 @@ const english: CalendarLabels = { bookable: "available", closed: "closed", byApp
 const spanish: CalendarLabels = { bookable: "disponible", closed: "cerrado", byAppointment: "solo con cita", tooSoon: "demasiado pronto",
   tooShort: "sin hueco suficiente", booked: "tienes una reserva", previousMonth: "Mes anterior", nextMonth: "Mes siguiente" };
 
-// Example Studio's March 2027 as its server answers it: closed on Sundays, too soon before the 3rd.
+// Example Shop's March 2027 as its server answers it: closed on Sundays, too soon before the 3rd.
 const march: Record<string, DayStatus> = {};
 for (let day = 1; day <= 31; day++) {
   const date = `2027-03-${String(day).padStart(2, "0")}`;
@@ -59,7 +59,7 @@ const slots = ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "12:00", "1
 
 export const scenes: Scene[] = [
   {
-    name: "booking", caption: "Choosing a day of March 2027 at Example Studio, then a free time: Sundays closed, the 1st and 2nd too soon", width: 420, height: 640,
+    name: "booking", caption: "Choosing a day of March 2027 at Example Shop, then a free time: Sundays closed, the 1st and 2nd too soon", width: 420, height: 640,
     html: () => page(markup(h("div", { style: { display: "flex", flexDirection: "column", gap: 16 } },
       h(views.MonthView, { grid: monthGrid("2027-03", 1), language: "en-GB", statuses: march, selected: "2027-03-09", months: bookingMonths("2027-03-01", 6),
         style: light, labels: english, onSelect: () => {}, onMonth: () => {} }),

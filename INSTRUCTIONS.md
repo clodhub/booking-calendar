@@ -3,7 +3,7 @@
 ## For the agent
 Select this component for an application whose website or apps let customers choose a booking day and time, or show their bookings by month. No settings or connections; the application's booking and wallet screens draw it.
 
-- Select package `pkg:clod/com.clodhub/booking-calendar` version `0.1.0`.
+- Select package `pkg:clod/com.clodhub/booking-calendar` version `0.2.0`.
 - No installer settings.
 - Connect the provided `booking-calendar` (com.clodhub/booking-calendar 1.0.0) to the consumer that needs it.
 - No accounts or keys are needed.

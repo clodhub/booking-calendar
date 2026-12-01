@@ -45,7 +45,7 @@ Required-local: `node --test tests/web.test.ts` runs the shared fixtures (`tests
 - `python3 tests/native.py android` (android, platform; tools: python3 3.12, gradle 9.5, java 26.0, sdkmanager 22.0)
 
 ## Scenarios and presentation
-On Example Studio's booking page in March 2027 Sundays are struck through, the 1st and 2nd are too soon and the 12th has no time long enough for a 90-minute booking; the customer chooses Tuesday 9 March and the free times appear in three columns; they choose 10:30. With VoiceOver the 9th is read as "Tuesday 9 March 2027, available". In the wallet the April calendar marks the two days they have bookings, in Spanish with weeks from Monday. On Apple TV the remote moves the focus between days, the focused day grows and shows the accent outline.
+On Example Shop's booking page in March 2027 Sundays are struck through, the 1st and 2nd are too soon and the 12th has no time long enough for a 90-minute booking; the customer chooses Tuesday 9 March and the free times appear in three columns; they choose 10:30. With VoiceOver the 9th is read as "Tuesday 9 March 2027, available". In the wallet the April calendar marks the two days they have bookings, in Spanish with weeks from Monday. On Apple TV the remote moves the focus between days, the focused day grows and shows the accent outline.
 
 ## Updates and removal
 Patch updates replace the files only; the component keeps no data.

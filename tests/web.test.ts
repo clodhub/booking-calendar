@@ -123,7 +123,7 @@ test("the times view: a labelled group of buttons, the chosen one pressed", () =
   assert.throws(() => TimesView({ times: [], label: "x", columns: 0, style: exampleStyle, onSelect: () => {} }), RangeError);
 });
 
-test("the example builds Example Studio's booking page from its server's answers", () => {
+test("the example builds Example Shop's booking page from its server's answers", () => {
   const days = { month: "2027-03", earliestDate: "2027-03-01", days: [{ date: "2027-03-01", status: "bookable" as const }, { date: "2027-03-07", status: "closed" as const }] };
   const events = { onDate: () => {}, onTime: () => {}, onMonth: () => {} };
   const page = bookingPage(h, days, { date: "2027-03-01", slots: [{ time: "09:00" }, { time: "09:30" }] }, { date: "2027-03-01", time: null }, events);

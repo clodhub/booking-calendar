@@ -2,7 +2,7 @@ import {
   bookingMonths, createBookingCalendarViews, monthGrid, type CalendarLabels, type CalendarStyle, type CreateElement, type DayStatus,
 } from "../implementation/web/index.ts";
 
-// Example Studio's booking page: the month's day statuses, then the free times of the chosen day, as its server answers them.
+// Example Shop's booking page: the month's day statuses, then the free times of the chosen day, as its server answers them.
 export type BookableDays = { month: string; earliestDate: string; days: { date: string; status: DayStatus }[] };
 export type FreeTimes = { date: string; slots: { time: string }[] };
 
